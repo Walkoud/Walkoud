@@ -1,6 +1,6 @@
 
 * **GPU :** RX 6900 XT $\rightarrow$ 416,00 €
-* **Carte mère :** B550 Aorus Elite AX V2 $\rightarrow$ 89,69 €
+* **Carte mère :** B550 Aorus Elite AX V2 rev1.5 $\rightarrow$ 89,69 €
 * **SSD :** WD Black SN850X 4To $\rightarrow$ 211,49 €
 * **CPU :** Ryzen 5 5600 $\rightarrow$ 91,89 €
 * **Boîtier :** Fractal Design North $\rightarrow$ 129,95 €
